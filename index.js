@@ -1,5 +1,5 @@
 const form = document.getElementById("form");
-const input = document.getElementById("input");
+const input = document.getElementById("search-input");
 const result = document.getElementById("result");
 const audio = document.getElementById("audio");
 
